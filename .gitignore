@@ -11,5 +11,8 @@ out/
 test-results/
 playwright-report/
 
+# Verification scripts.
+verify.js
+
 # Logs.
 *.log
